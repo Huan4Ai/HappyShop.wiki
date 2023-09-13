@@ -1,4 +1,4 @@
-## Neighborhoods Schema
+## `Users`
 
 | Field        | Type          | Description                               |
 |--------------|---------------|-------------------------------------------|
