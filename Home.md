@@ -9,7 +9,7 @@ List of features needed for the minimum viable product, MVP
 List of user stories for each feature and their respective acceptance criteria
 
 ## [[Database Schema | Database Schema]]
-Schema of the PostgreSQL database
+Schema of the MongoDB database
 
 ## [[API Routes| API Routes]]
 
