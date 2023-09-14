@@ -8,7 +8,15 @@
 | `email` | String        | required, unique       |
 | `phoneNumber`    | Number        |          |
 | `address`  | String          | |
+| `country`  | String          | |
+| `zipCode`  | String          | |
+| `city`  | String          | |
+| `state`  | String          | |
+| `password`  | String          | required|
+| `isAdmin`  | String          | required, default:false|
 | `createdAt`  | Datetime          | |
+| `updatedAt`  | Datetime          | |
+
 
 * `test eee`
 ---
