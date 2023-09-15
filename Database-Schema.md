@@ -43,3 +43,19 @@
 
 * `One product has many reviews`
 ---
+
+## `Categories`
+
+| Field        | Type          | Description                               |
+|--------------|---------------|-------------------------------------------|
+| `_id`        | ObjectId      | unique   |
+| `name`       | String        | required, unique             |
+| `description`       | String        | default: "/images/tablets-category.png"|
+| `image` | String        | required, unique       |
+| `attrs`    | Array of Objects        | { key: { type: String }, value: [{ type: String }] }          |
+| `createdAt`  | Datetime          | |
+| `updatedAt`  | Datetime          | |
+
+
+* `test eee`
+---
