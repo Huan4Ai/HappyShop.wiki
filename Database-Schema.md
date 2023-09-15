@@ -41,5 +41,5 @@
 | `updatedAt`  | Datetime          | |
 
 
-* `test eee`
+* `One product has many reviews`
 ---
