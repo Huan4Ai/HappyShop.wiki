@@ -59,3 +59,19 @@
 
 * `test eee`
 ---
+
+## `Orders`
+
+| Field        | Type          | Description                               |
+|--------------|---------------|-------------------------------------------|
+| `_id`        | ObjectId      | unique   |
+| `user`       | Reference ID for user        | required |
+| `orderTotal`       | Object        | {itemCount: {type: Number, required: true}, cartSubtotal: {type: Number, required: true}}|
+| `cartItems` | Array of Objects        | {name, price, image, quantity, count}       |
+| `attrs`    | Array of Objects        | { key: { type: String }, value: [{ type: String }] }          |
+| `createdAt`  | Datetime          | |
+| `updatedAt`  | Datetime          | |
+
+
+* `test eee`
+---
