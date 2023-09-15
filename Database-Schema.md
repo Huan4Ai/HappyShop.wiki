@@ -26,17 +26,17 @@
 | Field        | Type          | Description                               |
 |--------------|---------------|-------------------------------------------|
 | `_id`        | ObjectId      | unique   |
-| `name`       | String        | required             |
-| `lastName`       | String        | required|
-| `email` | String        | required, unique       |
-| `phoneNumber`    | Number        |          |
-| `address`  | String          | |
-| `country`  | String          | |
-| `zipCode`  | String          | |
-| `city`  | String          | |
-| `state`  | String          | |
-| `password`  | String          | required|
-| `isAdmin`  | String          | required, default:false|
+| `name`       | String        | required, unique             |
+| `description`       | String        | required|
+| `category` | String        | required       |
+| `count`    | Number        | required         |
+| `price`  | Number          | required |
+| `rating`  | Number          | |
+| `reviewsNumber`  | Number          | |
+| `sales`  | Number          | default:0 |
+| `attrs`  | Array of Objects          | {key: {type: String}, value: {type: String} |
+| `images`  | Array of Objects          | {path: {type: String, required: true}}|
+| `reviews`  | Array of Objects          | reference ID for review collection|
 | `createdAt`  | Datetime          | |
 | `updatedAt`  | Datetime          | |
 
