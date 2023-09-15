@@ -68,9 +68,12 @@
 | `user`       | Reference ID for user        | required |
 | `orderTotal`       | Object        | {itemCount: {type: Number, required: true}, cartSubtotal: {type: Number, required: true}}|
 | `cartItems` | Array of Objects        | {name, price, image, quantity, count}       |
-| `attrs`    | Array of Objects        | { key: { type: String }, value: [{ type: String }] }          |
-| `createdAt`  | Datetime          | |
-| `updatedAt`  | Datetime          | |
+| `paymentMethod`    | String        | required          |
+| `transactionResult`    | Object        | {status, createTime, amount}          |
+| `isPaid`    | Boolean        | required, default:false          |
+| `paidAt`    | Date        |           |
+| `isDelivered`    | Boolean        | required, default:false          |
+| `deliveredAt`    | Date        |           |
 
 
 * `test eee`
