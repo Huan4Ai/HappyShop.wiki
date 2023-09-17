@@ -18,7 +18,6 @@
 | `updatedAt`  | Datetime          | |
 
 
-* `test eee`
 ---
 
 ## `Products`
