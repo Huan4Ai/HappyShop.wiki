@@ -56,7 +56,6 @@
 | `updatedAt`  | Datetime          | |
 
 
-* `test eee`
 ---
 
 ## `Orders`
