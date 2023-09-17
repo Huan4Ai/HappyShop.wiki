@@ -77,7 +77,6 @@
 | `deliveredAt`    | Date        |           |
 
 
-* `test eee`
 ---
 
 ## `Reviews`
@@ -92,5 +91,4 @@
 | `updatedAt`  | Datetime          | |
 
 
-* `test eee`
 ---
