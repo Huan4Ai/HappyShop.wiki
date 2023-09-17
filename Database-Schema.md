@@ -78,3 +78,18 @@
 
 * `test eee`
 ---
+
+## `Reviews`
+
+| Field        | Type          | Description                               |
+|--------------|---------------|-------------------------------------------|
+| `_id`        | ObjectId      | unique   |
+| `comment`       | String        | required |
+| `rating`       | Number        | required |
+| `user`       | String | reference ID for user collection|
+| `createdAt`  | Datetime          | |
+| `updatedAt`  | Datetime          | |
+
+
+* `test eee`
+---
