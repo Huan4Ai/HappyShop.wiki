@@ -18,6 +18,9 @@
 | `updatedAt`  | Datetime          | |
 
 
+* `One user has many orders`
+
+
 ---
 
 ## `Products`
