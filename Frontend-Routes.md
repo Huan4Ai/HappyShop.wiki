@@ -8,6 +8,8 @@
 
 ## /cart
 
+## /product-list/category/:categoryName
+
 ## /product-details/:id
 
 ## /my-profile
