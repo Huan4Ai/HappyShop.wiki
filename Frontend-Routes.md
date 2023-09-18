@@ -20,8 +20,6 @@
 
 ## /user
 
-## /new-post
-
 ## /admin/orders
 
 ## /admin/order-details/:orderID
