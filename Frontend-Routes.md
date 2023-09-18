@@ -10,15 +10,32 @@
 
 ## /product-list/category/:categoryName
 
-## /product-details/:id
+## /product-details/:productID
 
 ## /user/cart-details
 
 ## /user/my-orders
 
-## /user/order-details/:id
+## /user/order-details/:orderID
 
 ## /user
 
 ## /new-post
-This is not an actual route. It will be a modal after clicking the "+" icon on the top right nav bar
+
+## /admin/orders
+
+## /admin/order-details/:orderID
+
+## /admin/products
+
+## /admin/edit-product/:productID
+
+## /admin/create-new-product
+
+## /admin/users
+
+## /admin/edit-user/:userID
+
+## /admin/chats
+
+## /admin/analytics
